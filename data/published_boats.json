@@ -788,5 +788,15 @@
     "volts": 24,
     "shaft_in": 60,
     "date": "2026-12-08"
+  },
+  {
+    "boat_name": "10Ft Jon Boat",
+    "slug": "10ft-jon-boat-thrust-shaft-battery-calculator",
+    "title": "10Ft Jon Boat Thrust, Shaft Length & LiFePO4 Battery Calculator (2026)",
+    "description": "Calculate exact trolling motor thrust (lbs), shaft length (inches), LiFePO4 battery runtime, and ABYC 60A wire gauge for 10Ft Jon Boat.",
+    "thrust_lbs": 80,
+    "volts": 24,
+    "shaft_in": 60,
+    "date": "2026-12-22"
   }
 ]
